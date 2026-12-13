@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SkillCheck — тест</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body data-page="take">
+  <header class="top"><div class="inner"><span class="logo">SkillCheck</span></div></header>
+  <main>
+    <p class="error" id="error"></p>
+
+    <!-- Шаг 1: знакомство -->
+    <div class="card narrow hidden" id="step-start">
+      <h1 id="test-title"></h1>
+      <p class="muted" id="test-info"></p>
+      <form id="start-form">
+        <label for="name">Ваше имя</label>
+        <input type="text" id="name" maxlength="100" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+        <p class="muted">После нажатия «Начать» включится таймер.</p>
+        <button type="submit" style="width:100%">Начать тест</button>
+      </form>
+    </div>
+
+    <!-- Шаг 2: вопросы -->
+    <form class="hidden" id="step-quiz">
+      <div class="timer" id="timer"><span>Осталось времени</span><span id="time-left">--:--</span></div>
+      <div id="questions"></div>
+      <button type="submit" id="finish-btn">Завершить тест</button>
+    </form>
+
+    <!-- Шаг 3: итог -->
+    <div class="card narrow hidden" id="step-done" style="text-align:center">
+      <h1>Спасибо!</h1>
+      <p class="muted">Ваши ответы отправлены. HR свяжется с вами.</p>
+      <div class="big-score" id="score"></div>
+    </div>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

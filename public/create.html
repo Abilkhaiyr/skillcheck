@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SkillCheck — новый тест</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body data-page="create">
+  <header class="top"><div class="inner">
+    <a class="logo" href="/dashboard.html">SkillCheck</a>
+    <a class="btn secondary" href="/dashboard.html">← К тестам</a>
+  </div></header>
+  <main>
+    <h1>Новый тест</h1>
+    <form id="test-form">
+      <div class="card">
+        <label for="title">Название</label>
+        <input type="text" id="title" maxlength="200" required>
+        <label for="time">Лимит времени (минут)</label>
+        <input type="number" id="time" min="1" max="480" value="15" required>
+      </div>
+      <div id="questions"></div>
+      <div class="row">
+        <button type="button" class="secondary" id="add-question">+ Добавить вопрос</button>
+        <button type="submit">Сохранить тест</button>
+      </div>
+      <p class="error" id="error"></p>
+    </form>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
